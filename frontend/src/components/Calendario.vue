@@ -21,12 +21,13 @@
       class="w-full border rounded-lg p-2 mb-3"
     />
 
-    <textarea>
-      v-model="descripcion"
-      placeholder="Descripción (opcional)"
-      class="w-full border rounded-lg p-2 mb-4 text-sm text-gray-600"
-      @keydown.enter.stop  
-    </textarea>
+    
+<textarea
+  v-model="descripcion"
+  placeholder="Descripción (opcional)"
+  class="w-full border rounded-lg p-2 mb-4 text-sm text-gray-600"
+  @keydown.enter.stop
+></textarea>
 
       <!-- colores -->
       <div class="flex gap-2 mb-4 justify-center">
