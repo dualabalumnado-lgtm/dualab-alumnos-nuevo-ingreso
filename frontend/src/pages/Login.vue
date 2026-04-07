@@ -4,7 +4,7 @@
 
     <div id="lamp-wrap">
       <div style="display:flex; align-items:flex-start; position:relative;">
-        <div style="display:flex; flex-direction:column;">
+        <div style="display:flex; flex-direction:column; align-items:center;">
           <div id="lamp-shade"></div>
           <div id="lamp-neck"></div>
           <div id="lamp-base"></div>
