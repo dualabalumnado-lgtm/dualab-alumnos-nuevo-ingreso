@@ -1,10 +1,8 @@
 <template>
-  <div class="min-h-screen bg-gradient-to-br from-brand-dark via-brand-primary to-brand-light text-white">
+  <div class="min-h-screen text-white">
     <Navbar />
-    <main class="flex-1 flex items-center justify-center p-6">
-      <div class="w-full max-w-5xl">
-        <RouterView />
-      </div>
+    <main class="flex-1">
+      <RouterView />
     </main>
   </div>
 </template>
